@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>はなぱん | 心とお米が満ちる、至高の米粉パン</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;600&family=Montserrat:wght@200;400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <style>
+        body {
+            font-family: 'Noto Serif JP', serif;
+            background-color: #fdfcf9; /* 柔らかな米の色 */
+            color: #333;
+        }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), 
+                        url('https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+        }
+        .eng-font { font-family: 'Montserrat', sans-serif; }
+        .fade-in { opacity: 0; transform: translateY(20px); transition: all 1s ease; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="fixed w-full z-50 px-8 py-6 flex justify-between items-center mix-blend-difference text-white">
+        <div class="text-2xl font-semibold tracking-widest">はなぱん</div>
+        <div class="hidden md:flex space-x-8 eng-font text-sm tracking-tighter">
+            <a href="#concept" class="hover:opacity-50 transition">CONCEPT</a>
+            <a href="#product" class="hover:opacity-50 transition">PRODUCT</a>
+            <a href="#access" class="hover:opacity-50 transition">ACCESS</a>
+        </div>
+    </nav>
+
+    <section class="h-screen flex items-center justify-center hero-bg relative">
+        <div class="text-center text-white">
+            <h1 class="text-4xl md:text-6xl mb-4 tracking-widest leading-loose reveal">
+                心、ほどける。<br>お米のパン。
+            </h1>
+            <p class="eng-font font-extralight tracking-[0.3em] reveal">HANAPAN RICE BREAD</p>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white eng-font text-xs tracking-widest animate-bounce">
+            SCROLL
+        </div>
+    </section>
+
+    <section id="concept" class="py-32 px-6 max-w-4xl mx-auto text-center">
+        <h2 class="text-sm eng-font tracking-[0.5em] text-gray-400 mb-12 reveal">CONCEPT</h2>
+        <p class="text-xl md:text-2xl leading-[2.5] mb-8 reveal">
+            厳選された国産米粉 100%。<br>
+            小麦を一切使わず、お米本来の甘みと<br>
+            驚くほどの「もちもち感」を追求しました。
+        </p>
+        <p class="text-gray-500 leading-loose reveal">
+            一口食べれば、あたたかな風景が広がる。<br>
+            「はなぱん」は、あなたの日常に小さな花を添える<br>
+            そんなパン屋でありたいと願っています。
+        </p>
+    </section>
+
+    <section id="product" class="bg-[#f7f3ed] py-32 px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-sm eng-font tracking-[0.5em] text-gray-400 mb-20 text-center">PRODUCT</h2>
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="reveal">
+                    <div class="aspect-[3/4] overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&q=80&w=800" alt="米粉食パン" class="w-full h-full object-cover hover:scale-105 transition duration-700">
+                    </div>
+                    <h3 class="text-lg mb-2">絹の米粉食パン</h3>
+                    <p class="text-sm text-gray-500">生でしっとり、焼いてサクもち。お米の香りが最も引き立つ逸品です。</p>
+                </div>
+                <div class="reveal" style="transition-delay: 0.2s;">
+                    <div class="aspect-[3/4] overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&q=80&w=800" alt="季節の米粉パン" class="w-full h-full object-cover hover:scale-105 transition duration-700">
+                    </div>
+                    <h3 class="text-lg mb-2">季節の彩り果実</h3>
+                    <p class="text-sm text-gray-500">旬の素材を練り込んだ、目にも鮮やかな限定の米粉パンです。</p>
+                </div>
+                <div class="reveal" style="transition-delay: 0.4s;">
+                    <div class="aspect-[3/4] overflow-hidden mb-6">
+                        <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&q=80&w=800" alt="お米の塩パン" class="w-full h-full object-cover hover:scale-105 transition duration-700">
+                    </div>
+                    <h3 class="text-lg mb-2">お米の塩パン</h3>
+                    <p class="text-sm text-gray-500">岩塩とバターが、お米の甘みを極限まで引き立てます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="access" class="py-32 px-6 bg-white">
+        <div class="max-w-2xl mx-auto text-center">
+            <h2 class="text-sm eng-font tracking-[0.5em] text-gray-400 mb-12">INFORMATION</h2>
+            <div class="space-y-6 text-sm tracking-widest leading-loose">
+                <p>はなぱん - HANAPAN</p>
+                <p>OPEN 10:00 - 18:00 (売切次第終了)</p>
+                <p>CLOSED 火曜日・水曜日</p>
+                <div class="pt-8">
+                    <p class="text-xs text-gray-400 mb-2">ADDRESS</p>
+                    <p>愛知県半田市近郊（詳細住所）</p>
+                </div>
+                <div class="pt-8">
+                    <a href="#" class="inline-block border border-gray-300 px-12 py-4 hover:bg-black hover:text-white transition duration-500 eng-font text-xs">INSTAGRAM</a>
+                </div>
+            </div>
+            <p class="mt-32 text-[10px] eng-font text-gray-300">© 2026 HANAPAN All Rights Reserved.</p>
+        </div>
+    </section>
+
+    <script>
+        // スクロールアニメーションの設定
+        ScrollReveal().reveal('.reveal', { 
+            distance: '50px',
+            duration: 1500,
+            easing: 'cubic-bezier(0.5, 0, 0, 1)',
+            interval: 200
+        });
+    </script>
+</body>
+</html>
